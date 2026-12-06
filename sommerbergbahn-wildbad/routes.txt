@@ -1,3 +1,2 @@
-route_id,agency_id,route_short_name,route_long_name,route_desc,route_type
-
-
+route_id,agency_id,route_short_name,route_long_name,route_desc,route_color,route_text_color,route_type
+sbb_wildbad,01,Sommerbergbahn,Standseilbahn "Sommerbergbahn" Bad Wildbad Uhlandplatz (Talstation) - Sommerberg (Bergstation),,C20000,FFFFFF,7
