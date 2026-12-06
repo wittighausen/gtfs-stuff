@@ -1,0 +1,2 @@
+feed_publisher_name,feed_publisher_url,feed_lang,default_lang,feed_start_date,feed_end_date,feed_version
+wittighausen,https://github.com/wittighausen/gtfs-stuff/,de,de,20261206,20270216,1
