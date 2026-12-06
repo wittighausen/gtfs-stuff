@@ -1,2 +1,2 @@
 agency_id,agency_name,agency_url,agency_timezone,agency_lang,agency_phone,agency_fare_url,agency_email
-sommerbergbahn_wildbad,Stadtwerke Bad Wildbad GmbH & Co. KG – Eigenbetrieb Sommerbergbahn,https://www.bad-wildbad.de/de/sommerbergbahn/,Europe/Berlin,de,+497081930241,https://www.bad-wildbad.de/de/sommerbergbahn/sbb-tarife/fahrpreise-der-sommerbergbahn-id_85/,
+01,Stadtwerke Bad Wildbad GmbH & Co. KG – Eigenbetrieb Sommerbergbahn,https://www.bad-wildbad.de/de/sommerbergbahn/,Europe/Berlin,de,+497081930241,https://www.bad-wildbad.de/de/sommerbergbahn/sbb-tarife/fahrpreise-der-sommerbergbahn-id_85/,
