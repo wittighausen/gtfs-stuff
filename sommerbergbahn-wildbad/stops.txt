@@ -1,1 +1,3 @@
-stop_id,stop_name,stop_lat,stop_lon,location_type,parent_station
+stop_id,stop_name,stop_lat,stop_lon
+sommerbergbahn_uhlandplatz,Bad Wildbad Uhlandplatz (Sommerbergbahn),48.75030691312056,8.548781162018367
+sommerbergbahn_sommerberg,Bad Wildbad Sommerberg (Sommerbergbahn),48.75066852175211,8.539557131096297
